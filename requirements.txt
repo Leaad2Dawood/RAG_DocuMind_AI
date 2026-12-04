@@ -1,0 +1,12 @@
+groq
+python-dotenv
+sentence-transformers
+pymupdf
+pinecone
+fastapi
+uvicorn
+python-multipart
+
+fastapi
+uvicorn
+python-multipart
